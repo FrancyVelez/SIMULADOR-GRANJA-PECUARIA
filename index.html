@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantilla Pecuaria – Grados 10° y 11°</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🌿 ASIGNATURA PECUARIA 🌿 FRANCY ELENA VÉLEZ </h1>
+    <p>Plantilla educativa: Grado 10° (Instalaciones) · Grado 11° (Reproducción)</p>
+    <div>
+      <h1>I.E. ZARAGOZA</h1>
+    </div>
+    <div class="header-meta">
+
+  </header>
+
+  <div class="grado-tabs print-hide">
+    <div class="grado-tab active" onclick="cambiarGrado('g10',this)">📗 Grado 10° (Instalaciones)</div>
+    <div class="grado-tab" onclick="cambiarGrado('g11',this)">📘 Grado 11° (Reproducción)</div>
+  </div>
+
+  <div class="main" id="main-content"></div>
+
+  <!-- MODAL RAZA -->
+  <div class="raza-modal-overlay print-hide" id="raza-modal-overlay" onclick="cerrarModal(event)">
+    <div class="raza-modal" id="raza-modal">
+      <img id="modal-img" src="" alt="">
+      <div class="raza-modal-body">
+        <h3 id="modal-nombre"></h3>
+        <p id="modal-desc"></p>
+        <button class="raza-modal-close" onclick="cerrarModalBtn()">✕ Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- QA SECTION -->
+  <section class="qa-section print-hide">
+    <div class="qa-container">
+      <h3>Foro Estudiantil - Dudas y Preguntas (<span id="current-qa-topic">General</span>)</h3>
+      <div class="qa-list" id="qa-list"></div>
+      <form class="qa-form" id="qa-form">
+        <input type="text" id="qa-author" placeholder="Tu Nombre (Estudiante)" required>
+        <textarea id="qa-question" placeholder="Escribe tu consulta aquí..." rows="3" required></textarea>
+        <button type="submit" class="btn btn-print">Enviar Pregunta</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
